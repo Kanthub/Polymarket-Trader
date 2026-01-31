@@ -1,0 +1,18 @@
+=== RUN   TestEventTrading_PlaceOrder
+=== RUN   TestEventTrading_PlaceOrder/Polymarket_Place_Order
+
+[DEBUG] Python Signature Output:
+Traceback (most recent call last):
+  File "/home/octavius/theWeb3Work/ccxt-test/event_trade1/polymarket_debug.py", line 39, in <module>
+    from py_clob_client.utils import get_eip712_message_types
+ModuleNotFoundError: No module named 'py_clob_client.utils'
+
+[DEBUG] Go Signature:
+0x11371a0984c29a5810ea76d09cc6592eb1b93807c385fd0e68e9d61ec068f27f6aebdc02ada38bc430d276a750a8ea4cb69dd6a823ffde08e5b07a07c77bbf131c
+[DEBUG] Signing Message: 1769863200POST/order{"order":{"salt":"1769863200058023389","maker":"0x4476Fe76b74d431B59BFf60c6337e4B0F4B177f6","signer":"0x3C0242A761f5D930dD049450358Ea753A5f768bA","taker":"0x0000000000000000000000000000000000000000","tokenId":"13244681086321087932946246027856416106585284024824496763706748621681543444582","makerAmount":"2000000","takerAmount":"20000000","expiration":"0","nonce":"0","feeRateBps":"0","side":0,"signatureType":2},"signature":"0x11371a0984c29a5810ea76d09cc6592eb1b93807c385fd0e68e9d61ec068f27f6aebdc02ada38bc430d276a750a8ea4cb69dd6a823ffde08e5b07a07c77bbf131c","owner":"0x3C0242A761f5D930dD049450358Ea753A5f768bA","orderType":"GTC"}
+    event_trading_test.go:46: Polymarket Response: {"error":"Unauthorized/Invalid api key"}
+    event_trading_test.go:49: Order Failed: api returned status 401: {"error":"Unauthorized/Invalid api key"}
+--- PASS: TestEventTrading_PlaceOrder (1.50s)
+    --- PASS: TestEventTrading_PlaceOrder/Polymarket_Place_Order (1.50s)
+PASS
+ok  	ccxt-test/event_trade1	(cached)

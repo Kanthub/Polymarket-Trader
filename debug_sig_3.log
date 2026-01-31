@@ -1,0 +1,16 @@
+=== RUN   TestEventTrading_PlaceOrder
+=== RUN   TestEventTrading_PlaceOrder/Polymarket_Place_Order
+
+[DEBUG] Python Signature Output:
+DEBUG_PY_VALUES: {"salt": 1769863370209448296, "maker": "0x4476Fe76b74d431B59BFf60c6337e4B0F4B177f6", "signer": "0x3C0242A761f5D930dD049450358Ea753A5f768bA", "taker": "0x0000000000000000000000000000000000000000", "tokenId": 13244681086321087932946246027856416106585284024824496763706748621681543444582, "makerAmount": 2000000, "takerAmount": 20000000, "expiration": 0, "nonce": 0, "feeRateBps": 0, "side": 0, "signatureType": 2}
+{"error": "'Signer' object has no attribute 'sign_typed_data'"}
+
+[DEBUG] Go Signature:
+0x24e8d98c9bfb4d1378e38b4cbfd5ea718f632341fb08b012c73895e4ec47be2573d06b2c9aa08f8a5f364b5a2c110cda4ad79866ccdd16ebd8eddc1b9671e1dc1c
+[DEBUG] Signing Message: 1769863370POST/order{"order":{"salt":"1769863370209448296","maker":"0x4476Fe76b74d431B59BFf60c6337e4B0F4B177f6","signer":"0x3C0242A761f5D930dD049450358Ea753A5f768bA","taker":"0x0000000000000000000000000000000000000000","tokenId":"13244681086321087932946246027856416106585284024824496763706748621681543444582","makerAmount":"2000000","takerAmount":"20000000","expiration":"0","nonce":"0","feeRateBps":"0","side":0,"signatureType":2},"signature":"0x24e8d98c9bfb4d1378e38b4cbfd5ea718f632341fb08b012c73895e4ec47be2573d06b2c9aa08f8a5f364b5a2c110cda4ad79866ccdd16ebd8eddc1b9671e1dc1c","owner":"0x3C0242A761f5D930dD049450358Ea753A5f768bA","orderType":"GTC"}
+    event_trading_test.go:46: Polymarket Response: {"error":"Unauthorized/Invalid api key"}
+    event_trading_test.go:49: Order Failed: api returned status 401: {"error":"Unauthorized/Invalid api key"}
+--- PASS: TestEventTrading_PlaceOrder (1.82s)
+    --- PASS: TestEventTrading_PlaceOrder/Polymarket_Place_Order (1.82s)
+PASS
+ok  	ccxt-test/event_trade1	1.821s

@@ -1,0 +1,20 @@
+cat <<EOF >> ~/.bashrc
+
+# --- CCXT Testnet Keys (Auto-added) ---
+export DERIBIT_TEST_APIKEY="Ozl3Ygp5"
+export DERIBIT_TEST_SECRET="5UP-yWV0iBH1iKnDuBAbZRnU-CxNc08uoCrk9VzFOVk"
+
+export OKX_TEST_APIKEY="2b3b737b-3000-4c34-879f-c318b6f3cc14"
+export OKX_TEST_SECRET="B3F1CDA3F4107324083D50F41FC2ED3B"
+export OKX_TEST_PASSWORD="Zht225869/"
+
+export BYBIT_TEST_APIKEY="p48ZBuRzHZAHWCuC6Z"
+export BYBIT_TEST_SECRET="qYH4kkSZ4dSQdrncH5RFy5h2a0sc6iKsiORA"
+
+export BINANCE_TEST_APIKEY="awyG1iMlw9p16qE3OPfjaSQKVwKpOVlNLgJDGE8IW4d4MwlogO4tXGwcmpej1Q54"
+export BINANCE_TEST_SECRET="bs7CkUgRUKsixUlis9cKKlXRnIflbXnIgwRaMRDAfVzA2Wsvzf72lMQtlh93coea"
+# --------------------------------------
+EOF
+
+source ~/.bashrc
+echo "Keys configured successfully!"
